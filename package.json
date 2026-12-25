@@ -1,0 +1,22 @@
+{
+  "name": "hookbreaker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.15.0"
+  },
+  "scripts": {
+    "preinstall": "node scripts/check-node-version.mjs",
+    "pretypecheck": "node scripts/check-node-version.mjs",
+    "typecheck": "tsc --noEmit",
+    "pretest": "node scripts/check-node-version.mjs",
+    "test": "node --test",
+    "prebuild": "node scripts/check-node-version.mjs",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "typescript": "^7.1.2"
+  }
+}
